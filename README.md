@@ -4,7 +4,7 @@ A responsive URL shortening application built with React and Tailwind CSS. This 
 
 ## Live Demo
 
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Shortly](https://shortly-three-iota.vercel.app/)
 
 ## Features
 

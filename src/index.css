@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/Font/Poppins-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url('./assets/Font/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@theme {
+  --color-blue400: hsl(180, 66%, 49%);
+  --color-purple950: hsl(257, 27%, 26%);
+  --color-red400: hsl(0, 87%, 67%);
+  --color-gray400:  hsl(0, 0%, 75%);
+  --color-gray500: hsl(257, 7%, 63%);
+  --color-gray900: hsl(255, 11%, 22%);
+  --color-gray950: hsl(260, 8%, 14%);
+
+  --font-poppins: "Poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: var(--font-poppins);
+}
